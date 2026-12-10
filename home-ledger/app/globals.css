@@ -1,0 +1,188 @@
+:root {
+  color: #1c1915;
+  background: #f4f0e6;
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+.page {
+  width: min(100%, 32rem);
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #6d675e;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0.35rem 0 0;
+  font-family: Georgia, "Iowan Old Style", Palatino, serif;
+  font-size: 2.4rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.month {
+  margin: 0.6rem 0 0;
+  color: #6d675e;
+}
+
+.total {
+  margin: 1.5rem 0 0;
+  font-family: Georgia, "Iowan Old Style", Palatino, serif;
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+form,
+.list {
+  margin-top: 1.5rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+label span,
+.list h2 {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #6d675e;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+input,
+select {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #d9d1c3;
+  border-radius: 0.4rem;
+  background: #fffdf8;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+button {
+  min-height: 3rem;
+  border: 0;
+  border-radius: 0.4rem;
+  background: #1f4d3a;
+  color: #f4f0e6;
+}
+
+button:disabled {
+  opacity: 0.6;
+}
+
+.error {
+  margin: 0.75rem 0 0;
+  color: #8a2e24;
+}
+
+.list {
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.25rem 0.75rem;
+  padding: 0.9rem 0;
+  border-top: 1px solid #e4dccf;
+}
+
+.list li strong {
+  font-weight: 600;
+}
+
+.meta {
+  color: #6d675e;
+  font-size: 0.9rem;
+}
+
+.remove {
+  grid-row: span 2;
+  align-self: center;
+  min-height: 2.4rem;
+  padding: 0 0.8rem;
+  background: transparent;
+  color: #8a2e24;
+  border: 1px solid #e4dccf;
+}
+
+.empty {
+  margin: 1.5rem 0 0;
+  color: #6d675e;
+}
+
+.foot {
+  margin: 2rem 0 0;
+  color: #6d675e;
+  font-size: 0.85rem;
+}
+
+.banks h2,
+.sample {
+  color: #6d675e;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.banks h2 {
+  margin: 0 0 0.35rem;
+}
+
+.sample {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.15rem 0.45rem;
+  border: 1px solid #d9d1c3;
+  border-radius: 999px;
+}
+
+.bank-actions {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.ghost {
+  background: transparent;
+  color: #1f4d3a;
+  border: 1px solid #1f4d3a;
+}
+
+.bank-meta {
+  grid-column: 1 / -1;
+}
