@@ -150,3 +150,39 @@ button:disabled {
   color: #6d675e;
   font-size: 0.85rem;
 }
+
+.banks h2,
+.sample {
+  color: #6d675e;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.banks h2 {
+  margin: 0 0 0.35rem;
+}
+
+.sample {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.15rem 0.45rem;
+  border: 1px solid #d9d1c3;
+  border-radius: 999px;
+}
+
+.bank-actions {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.ghost {
+  background: transparent;
+  color: #1f4d3a;
+  border: 1px solid #1f4d3a;
+}
+
+.bank-meta {
+  grid-column: 1 / -1;
+}
